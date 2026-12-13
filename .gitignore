@@ -28,7 +28,9 @@ Thumbs.db
 NEXT-STEPS.md
 .ai/session-handoff.md
 .ai/token-hotspots/
+.ai/token-hotspots-archive/
 .ai/pitfalls/
+.ai/pitfalls-archive/
 
 # AI 协作观察记录（本地 meta，不进入正式提交）
 ai-records/token-hotspots/*.md

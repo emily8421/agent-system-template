@@ -1,11 +1,13 @@
 # TEMPLATE-UPGRADE: staging 归档目录的 .gitignore 启用仓自维护提醒
 
-> 来源：agent-system-template（领域模板仓）同步收尾 pitfall（2026-12-13 实翻车，SUMMARY rollup #2 §5 立案）
+> 来源：agent-system-template（emily8421/agent-system-template）派生项目回流
+> 观察出处：2026-12-13 同步收尾 pitfall 实翻车，本仓 SUMMARY rollup #2 §5 立案
+> 母仓 issue：emily8421/ai-project-template#687（2026-12-13 提交，label proposal + from:agent-system-template）
 > 状态：**草案 · 待维护者确认**（含建议与待确认项，非既成事实）
-> 目标版本：实施时按母模板版本纪律判定（本提案预估 `patch`，见 Release impact）
+> 目标模板版本：ai-project-template v1.86.10+（实施基线；版本判定以维护者 triage 为准）
 > Release impact：none（仅新增提案文件，不改 VERSION）
 > Release strategy：单独发布（若与路由标注案同轮 triage，可按维护者判断聚合）
-> 仓库角色：领域模板仓（相对母模板为下游，上行 B 回流）
+> 仓库角色：B 组 · 待上行跨领域（回流母模板）
 
 ## 1. 背景
 
